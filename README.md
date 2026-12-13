@@ -1,5 +1,3 @@
-# smart-expense-tracker
-Aplikasi pencatat pengeluaran harian dan daftar tugas berbasis Python CLI.
 # Smart Expense & Task Tracker
 Aplikasi pencatat pengeluaran harian dan daftar tugas berbasis Python CLI.
 
